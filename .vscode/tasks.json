@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "java (build)",
+      "paths": ["${workspaceFolder}"],
+      "isFullBuild": false,
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": [],
+      "label": "java (build): Build Workspace",
+      "detail": "$(tools) Build all the Java projects in workspace."
+    },
+    {
+      "label": "Maven: build",
+      "type": "shell",
+      "command": "mvn clean package -DskipTests",
+      "options": { "cwd": "${workspaceFolder}/crypto-news-analyst" },
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": "$mvn"
+    },
+    {
+      "label": "Maven: test",
+      "type": "shell",
+      "command": "mvn test",
+      "options": { "cwd": "${workspaceFolder}/crypto-news-analyst" },
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": "$mvn"
+    },
+    {
+      "label": "Docker: up",
+      "type": "shell",
+      "command": "docker compose up -d",
+      "options": { "cwd": "${workspaceFolder}/crypto-news-analyst" },
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Docker: down",
+      "type": "shell",
+      "command": "docker compose down",
+      "options": { "cwd": "${workspaceFolder}/crypto-news-analyst" },
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": []
+    }
+  ]
+}

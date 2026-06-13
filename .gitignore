@@ -1,0 +1,33 @@
+### Secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+
+### Build outputs
+target/
+dist/
+build/
+out/
+
+### IDE
+.idea/
+*.iml
+.vscode/settings.json
+
+### OS
+.DS_Store
+Thumbs.db
+
+### Logs
+*.log
+logs/
+
+### Maven wrapper jar (downloaded on first run)
+.mvn/wrapper/maven-wrapper.jar
+
+### Node
+node_modules/
+
+### Playwright output
+.playwright-mcp/
